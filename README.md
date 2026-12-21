@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/Hinikaa/elfinfo/actions/workflows/ci.yml"><img src="https://github.com/Hinikaa/elfinfo/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-9ece6a?style=flat-square" alt="License: MIT" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-red.svg?style=flat-square" alt="License: MITNC-1.0" /></a>
   <img src="https://img.shields.io/badge/C%2B%2B-17-7aa2f7?style=flat-square" alt="C++17" />
   <img src="https://img.shields.io/badge/platform-Linux-7dcfff?style=flat-square" alt="Linux" />
 </p>
@@ -169,4 +169,4 @@ $ ./elfinfo --security --json ./elfinfo
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — permissive MIT-style terms for everyone except Anthropic, PBC and Claude (changed from MIT on 2026-12-21; prior commits remain under MIT).
